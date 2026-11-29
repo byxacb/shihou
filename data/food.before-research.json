@@ -1,0 +1,3440 @@
+{
+  "meta": {
+    "note": "演示用最小知识库：20+ 食材 / 8 节气 / 12 食谱。营养值为按《中国食物成分表（第6版）》口径的估算，页码待核；不构成医疗建议。",
+    "weather": {
+      "place": "大理·下关",
+      "date": "2026-11-28",
+      "temp": "4–17℃",
+      "humidity": 33,
+      "source": "wttr.in 2026-11-28"
+    }
+  },
+  "terms": [
+    {
+      "id": "lichun",
+      "name": "立春",
+      "start": "2026-02-04",
+      "end": "2026-02-18",
+      "hou": [
+        "东风解冻",
+        "蛰虫始振",
+        "鱼陟负冰"
+      ],
+      "line": "立春咬春，春饼与芽菜。",
+      "ingredients": [
+        "豌豆尖",
+        "荠菜",
+        "春笋",
+        "韭菜",
+        "莴笋"
+      ],
+      "body": [
+        "困倦",
+        "口干",
+        "过敏"
+      ],
+      "gaps": [
+        "vc",
+        "fiber",
+        "betaCarotene"
+      ],
+      "strategy": [
+        "芽菜",
+        "绿叶菜",
+        "少油"
+      ]
+    },
+    {
+      "id": "yushui",
+      "name": "雨水",
+      "start": "2026-02-19",
+      "end": "2026-03-04",
+      "hou": [
+        "獭祭鱼",
+        "候雁北",
+        "草木萌动"
+      ],
+      "line": "雨水润物，荠菜最鲜。",
+      "ingredients": [
+        "荠菜",
+        "春笋",
+        "菠菜",
+        "芹菜",
+        "豌豆尖"
+      ],
+      "body": [
+        "湿冷",
+        "乏力",
+        "胃口差"
+      ],
+      "gaps": [
+        "vc",
+        "fiber",
+        "potassium"
+      ],
+      "strategy": [
+        "荠菜",
+        "春笋",
+        "汤水"
+      ]
+    },
+    {
+      "id": "jingzhe",
+      "name": "惊蛰",
+      "start": "2026-03-05",
+      "end": "2026-03-19",
+      "hou": [
+        "桃始华",
+        "仓庚鸣",
+        "鹰化为鸠"
+      ],
+      "line": "惊蛰吃梨，春雷动，虫醒。",
+      "ingredients": [
+        "雪梨",
+        "荠菜",
+        "春笋",
+        "菠菜",
+        "香椿"
+      ],
+      "body": [
+        "口干",
+        "过敏",
+        "上火感"
+      ],
+      "gaps": [
+        "betaCarotene",
+        "vc",
+        "water"
+      ],
+      "strategy": [
+        "梨",
+        "春笋",
+        "汤水"
+      ]
+    },
+    {
+      "id": "chunfen",
+      "name": "春分",
+      "start": "2026-03-20",
+      "end": "2026-04-04",
+      "hou": [
+        "玄鸟至",
+        "雷乃发声",
+        "始电"
+      ],
+      "line": "春分昼夜平，香椿拌豆腐。",
+      "ingredients": [
+        "香椿",
+        "北豆腐",
+        "荠菜",
+        "莴笋",
+        "韭菜"
+      ],
+      "body": [
+        "困倦",
+        "过敏",
+        "口干"
+      ],
+      "gaps": [
+        "vc",
+        "fiber",
+        "betaCarotene"
+      ],
+      "strategy": [
+        "香椿",
+        "绿叶菜",
+        "豆腐"
+      ]
+    },
+    {
+      "id": "qingming",
+      "name": "清明",
+      "start": "2026-04-05",
+      "end": "2026-04-19",
+      "hou": [
+        "桐始华",
+        "田鼠化为鴽",
+        "虹始见"
+      ],
+      "line": "清明前后，种瓜点豆；青团。",
+      "ingredients": [
+        "荠菜",
+        "春笋",
+        "菠菜",
+        "豌豆",
+        "香椿"
+      ],
+      "body": [
+        "湿重",
+        "胃口差",
+        "困"
+      ],
+      "gaps": [
+        "fiber",
+        "vc",
+        "potassium"
+      ],
+      "strategy": [
+        "春笋",
+        "荠菜",
+        "清淡"
+      ]
+    },
+    {
+      "id": "guyu",
+      "name": "谷雨",
+      "start": "2026-04-20",
+      "end": "2026-05-04",
+      "hou": [
+        "萍始生",
+        "鸣鸠拂其羽",
+        "戴胜降于桑"
+      ],
+      "line": "谷雨茶，春笋收尾。",
+      "ingredients": [
+        "春笋",
+        "香椿",
+        "莴笋",
+        "豌豆",
+        "芹菜"
+      ],
+      "body": [
+        "湿热",
+        "困",
+        "口干"
+      ],
+      "gaps": [
+        "potassium",
+        "vc",
+        "water"
+      ],
+      "strategy": [
+        "莴笋",
+        "芹菜",
+        "汤水"
+      ]
+    },
+    {
+      "id": "lixia",
+      "name": "立夏",
+      "start": "2026-05-05",
+      "end": "2026-05-20",
+      "hou": [
+        "蝼蝈鸣",
+        "蚯蚓出",
+        "王瓜生"
+      ],
+      "line": "立夏尝三新：樱桃/青梅/蚕豆（素版）。",
+      "ingredients": [
+        "青蚕豆",
+        "豌豆",
+        "黄瓜",
+        "番茄",
+        "莴笋"
+      ],
+      "body": [
+        "出汗",
+        "胃口差",
+        "口干"
+      ],
+      "gaps": [
+        "water",
+        "potassium",
+        "vc"
+      ],
+      "strategy": [
+        "蚕豆",
+        "黄瓜",
+        "汤水"
+      ]
+    },
+    {
+      "id": "xiaoman",
+      "name": "小满",
+      "start": "2026-05-21",
+      "end": "2026-06-04",
+      "hou": [
+        "苦菜秀",
+        "靡草死",
+        "麦秋至"
+      ],
+      "line": "小满苦菜，清热不寒。",
+      "ingredients": [
+        "苦瓜",
+        "黄瓜",
+        "番茄",
+        "豇豆",
+        "毛豆"
+      ],
+      "body": [
+        "湿热",
+        "口干",
+        "食欲差"
+      ],
+      "gaps": [
+        "water",
+        "potassium",
+        "vc"
+      ],
+      "strategy": [
+        "苦瓜",
+        "黄瓜",
+        "少油"
+      ]
+    },
+    {
+      "id": "mangzhong",
+      "name": "芒种",
+      "start": "2026-06-05",
+      "end": "2026-06-20",
+      "hou": [
+        "螳螂生",
+        "鵙始鸣",
+        "反舌无声"
+      ],
+      "line": "芒种忙，梅子黄；煮梅。",
+      "ingredients": [
+        "毛豆",
+        "黄瓜",
+        "番茄",
+        "茄子",
+        "豇豆"
+      ],
+      "body": [
+        "出汗多",
+        "乏力",
+        "口干"
+      ],
+      "gaps": [
+        "potassium",
+        "water",
+        "vc"
+      ],
+      "strategy": [
+        "毛豆",
+        "番茄",
+        "汤水"
+      ]
+    },
+    {
+      "id": "xiazhi",
+      "name": "夏至",
+      "start": "2026-06-21",
+      "end": "2026-07-06",
+      "hou": [
+        "鹿角解",
+        "蝉始鸣",
+        "半夏生"
+      ],
+      "line": "夏至面，冬至饺（素版）。",
+      "ingredients": [
+        "番茄",
+        "黄瓜",
+        "茄子",
+        "毛豆",
+        "绿豆"
+      ],
+      "body": [
+        "口干",
+        "出汗",
+        "食欲差"
+      ],
+      "gaps": [
+        "water",
+        "potassium",
+        "vc"
+      ],
+      "strategy": [
+        "番茄",
+        "绿豆",
+        "汤水"
+      ]
+    },
+    {
+      "id": "xiaoshu",
+      "name": "小暑",
+      "start": "2026-07-07",
+      "end": "2026-07-22",
+      "hou": [
+        "温风至",
+        "蟋蟀居宇",
+        "鹰始鸷"
+      ],
+      "line": "小暑吃藕，绿豆汤。",
+      "ingredients": [
+        "莲藕",
+        "绿豆",
+        "冬瓜",
+        "丝瓜",
+        "苦瓜"
+      ],
+      "body": [
+        "口干",
+        "出汗多",
+        "食欲差"
+      ],
+      "gaps": [
+        "water",
+        "potassium",
+        "betaCarotene"
+      ],
+      "strategy": [
+        "冬瓜",
+        "胡萝卜",
+        "汤水"
+      ]
+    },
+    {
+      "id": "dashu",
+      "name": "大暑",
+      "start": "2026-07-23",
+      "end": "2026-08-06",
+      "hou": [
+        "腐草为萤",
+        "土润溽暑",
+        "大雨时行"
+      ],
+      "line": "大暑湿热，冬瓜薏米。",
+      "ingredients": [
+        "冬瓜",
+        "薏米",
+        "绿豆",
+        "丝瓜",
+        "苦瓜",
+        "莲子"
+      ],
+      "body": [
+        "湿热",
+        "乏力",
+        "口干"
+      ],
+      "gaps": [
+        "water",
+        "potassium",
+        "fiber"
+      ],
+      "strategy": [
+        "冬瓜",
+        "薏米",
+        "汤水"
+      ]
+    },
+    {
+      "id": "liqiu",
+      "name": "立秋",
+      "start": "2026-08-07",
+      "end": "2026-08-22",
+      "hou": [
+        "凉风至",
+        "白露降",
+        "寒蝉鸣"
+      ],
+      "line": "立秋啃秋，梨与藕。",
+      "ingredients": [
+        "雪梨",
+        "莲藕",
+        "山药",
+        "百合（鲜）",
+        "银耳（干）"
+      ],
+      "body": [
+        "秋燥",
+        "口干",
+        "皮肤干"
+      ],
+      "gaps": [
+        "betaCarotene",
+        "water",
+        "fiber"
+      ],
+      "strategy": [
+        "梨",
+        "莲藕",
+        "汤水"
+      ]
+    },
+    {
+      "id": "chushu",
+      "name": "处暑",
+      "start": "2026-08-23",
+      "end": "2026-09-06",
+      "hou": [
+        "鹰乃祭鸟",
+        "天地始肃",
+        "禾乃登"
+      ],
+      "line": "处暑送鸭（素版），百合银耳。",
+      "ingredients": [
+        "百合（鲜）",
+        "银耳（干）",
+        "莲藕",
+        "雪梨",
+        "山药"
+      ],
+      "body": [
+        "燥",
+        "乏力",
+        "口干"
+      ],
+      "gaps": [
+        "betaCarotene",
+        "potassium",
+        "fiber"
+      ],
+      "strategy": [
+        "百合",
+        "银耳",
+        "汤水"
+      ]
+    },
+    {
+      "id": "bailu",
+      "name": "白露",
+      "start": "2026-09-07",
+      "end": "2026-09-22",
+      "hou": [
+        "鸿雁来",
+        "玄鸟归",
+        "群鸟养羞"
+      ],
+      "line": "白露身不露，喝粥。",
+      "ingredients": [
+        "小米",
+        "红薯",
+        "山药",
+        "百合（鲜）",
+        "核桃"
+      ],
+      "body": [
+        "凉燥",
+        "口干",
+        "便秘"
+      ],
+      "gaps": [
+        "betaCarotene",
+        "fiber",
+        "vc"
+      ],
+      "strategy": [
+        "红薯",
+        "山药",
+        "粥"
+      ]
+    },
+    {
+      "id": "qiufen",
+      "name": "秋分",
+      "start": "2026-09-23",
+      "end": "2026-10-07",
+      "hou": [
+        "雷始收声",
+        "蛰虫坯户",
+        "水始涸"
+      ],
+      "line": "秋分丰收，板栗芋头。",
+      "ingredients": [
+        "板栗",
+        "芋头",
+        "红薯",
+        "南瓜",
+        "小米"
+      ],
+      "body": [
+        "秋燥",
+        "便秘",
+        "胃口好"
+      ],
+      "gaps": [
+        "fiber",
+        "betaCarotene",
+        "potassium"
+      ],
+      "strategy": [
+        "板栗",
+        "芋头",
+        "根菜"
+      ]
+    },
+    {
+      "id": "hanlu",
+      "name": "寒露",
+      "start": "2026-10-08",
+      "end": "2026-10-22",
+      "hou": [
+        "鸿雁来宾",
+        "雀入大水为蛤",
+        "菊有黄华"
+      ],
+      "line": "寒露脚不露，芝麻/核桃。",
+      "ingredients": [
+        "核桃",
+        "板栗",
+        "山药",
+        "莲藕",
+        "银耳（干）"
+      ],
+      "body": [
+        "凉燥",
+        "皮肤干",
+        "口干"
+      ],
+      "gaps": [
+        "betaCarotene",
+        "fiber",
+        "potassium"
+      ],
+      "strategy": [
+        "核桃",
+        "莲藕",
+        "汤水"
+      ]
+    },
+    {
+      "id": "shuangjiang",
+      "name": "霜降",
+      "start": "2026-10-23",
+      "end": "2026-11-06",
+      "hou": [
+        "豺乃祭兽",
+        "草木黄落",
+        "蛰虫咸俯"
+      ],
+      "line": "霜降吃柿子，萝卜。",
+      "ingredients": [
+        "柿子",
+        "白萝卜",
+        "板栗",
+        "芋头",
+        "红薯"
+      ],
+      "body": [
+        "燥",
+        "胃口好",
+        "口干"
+      ],
+      "gaps": [
+        "betaCarotene",
+        "fiber",
+        "potassium"
+      ],
+      "strategy": [
+        "柿子",
+        "萝卜",
+        "根菜"
+      ]
+    },
+    {
+      "id": "lidong",
+      "name": "立冬",
+      "start": "2026-11-07",
+      "end": "2026-11-21",
+      "hou": [
+        "水始冰",
+        "地始冻",
+        "雉入大水为蜃"
+      ],
+      "line": "立冬补冬，萝卜白菜，炭火与汤。",
+      "ingredients": [
+        "白萝卜",
+        "白菜",
+        "山药",
+        "莲藕",
+        "核桃"
+      ],
+      "body": [
+        "冷",
+        "蔬果少",
+        "皮肤干"
+      ],
+      "gaps": [
+        "vc",
+        "fiber",
+        "calcium"
+      ],
+      "strategy": [
+        "白菜",
+        "萝卜",
+        "热食"
+      ]
+    },
+    {
+      "id": "xiaoxue",
+      "name": "小雪",
+      "start": "2026-11-22",
+      "end": "2026-12-06",
+      "hou": [
+        "虹藏不见",
+        "天气上升地气下降",
+        "闭塞而成冬"
+      ],
+      "line": "小雪腌菜，豌豆尖最嫩，温差大、气候干。",
+      "ingredients": [
+        "豌豆尖",
+        "紫萝卜",
+        "白萝卜",
+        "青蚕豆",
+        "儿菜",
+        "酸腌菜"
+      ],
+      "body": [
+        "干冷",
+        "蔬果少",
+        "皮肤干"
+      ],
+      "gaps": [
+        "vc",
+        "fiber",
+        "calcium"
+      ],
+      "strategy": [
+        "豌豆尖",
+        "豆腐",
+        "热汤"
+      ]
+    },
+    {
+      "id": "daxue",
+      "name": "大雪",
+      "start": "2026-12-07",
+      "end": "2026-12-21",
+      "hou": [
+        "鹖鴠不鸣",
+        "虎始交",
+        "荔挺出"
+      ],
+      "line": "大雪腌菜，根菜最甜。",
+      "ingredients": [
+        "白萝卜",
+        "紫萝卜",
+        "儿菜",
+        "酸腌菜",
+        "香菇（鲜）"
+      ],
+      "body": [
+        "冷",
+        "便秘",
+        "蔬果少"
+      ],
+      "gaps": [
+        "fiber",
+        "vc",
+        "calcium"
+      ],
+      "strategy": [
+        "根菜",
+        "木耳",
+        "热食"
+      ]
+    },
+    {
+      "id": "dongzhi",
+      "name": "冬至",
+      "start": "2026-12-22",
+      "end": "2027-01-04",
+      "hou": [
+        "蚯蚓结",
+        "麋角解",
+        "水泉动"
+      ],
+      "line": "冬至一阳生，一碗汤。",
+      "ingredients": [
+        "莲藕",
+        "山药",
+        "花生",
+        "枸杞（干）",
+        "小米"
+      ],
+      "body": [
+        "冷",
+        "日照少",
+        "便秘"
+      ],
+      "gaps": [
+        "calcium",
+        "fiber",
+        "potassium"
+      ],
+      "strategy": [
+        "莲藕",
+        "山药",
+        "汤水"
+      ]
+    },
+    {
+      "id": "xiaohan",
+      "name": "小寒",
+      "start": "2027-01-05",
+      "end": "2027-01-19",
+      "hou": [
+        "雁北乡",
+        "鹊始巢",
+        "雉始雊"
+      ],
+      "line": "小寒大寒，冻成一团；热粥慢炖。",
+      "ingredients": [
+        "小米",
+        "南瓜",
+        "红薯",
+        "核桃",
+        "花生"
+      ],
+      "body": [
+        "冷",
+        "口干",
+        "蔬果少"
+      ],
+      "gaps": [
+        "betaCarotene",
+        "vc",
+        "fiber"
+      ],
+      "strategy": [
+        "南瓜",
+        "小米",
+        "热粥"
+      ]
+    },
+    {
+      "id": "dahan",
+      "name": "大寒",
+      "start": "2027-01-20",
+      "end": "2027-02-03",
+      "hou": [
+        "鸡始乳",
+        "征鸟厉疾",
+        "水泽腹坚"
+      ],
+      "line": "大寒迎年，腌菜与豆制品。",
+      "ingredients": [
+        "酸腌菜",
+        "北豆腐",
+        "香干",
+        "白菜",
+        "木耳（干）"
+      ],
+      "body": [
+        "冷",
+        "年节油腻",
+        "便秘"
+      ],
+      "gaps": [
+        "fiber",
+        "vc",
+        "potassium"
+      ],
+      "strategy": [
+        "酸腌菜",
+        "豆腐",
+        "清淡"
+      ]
+    }
+  ],
+  "ingredients": [
+    {
+      "id": "wandouxian",
+      "name": "豌豆尖",
+      "cat": "叶菜",
+      "season": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 34,
+        "protein": 4,
+        "fat": 0.4,
+        "carb": 4.8,
+        "fiber": 1.9,
+        "calcium": 40,
+        "iron": 2,
+        "vc": 67,
+        "potassium": 220,
+        "betaCarotene": 2700
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "南涧冬早豌豆，掐了又长。"
+    },
+    {
+      "id": "ziluobo",
+      "name": "紫萝卜",
+      "cat": "根茎",
+      "season": [
+        11,
+        12,
+        1
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 25,
+        "protein": 0.8,
+        "fat": 0.2,
+        "carb": 5,
+        "fiber": 1.6,
+        "calcium": 30,
+        "iron": 0.5,
+        "vc": 20,
+        "potassium": 230,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "花青素在皮，腌着吃。"
+    },
+    {
+      "id": "bailuobo",
+      "name": "白萝卜",
+      "cat": "根茎",
+      "season": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 21,
+        "protein": 0.9,
+        "fat": 0.1,
+        "carb": 4,
+        "fiber": 1,
+        "calcium": 36,
+        "iron": 0.5,
+        "vc": 21,
+        "potassium": 173,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "小雪腌菜，素版是腌萝卜。"
+    },
+    {
+      "id": "candan",
+      "name": "青蚕豆",
+      "cat": "豆类",
+      "season": [
+        11,
+        12,
+        3,
+        4
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 111,
+        "protein": 8.8,
+        "fat": 0.4,
+        "carb": 19.5,
+        "fiber": 3.1,
+        "calcium": 16,
+        "iron": 1.5,
+        "vc": 16,
+        "potassium": 391,
+        "betaCarotene": 300
+      },
+      "allergens": [
+        "蚕豆病"
+      ],
+      "avoid": [
+        "蚕豆病"
+      ],
+      "note": "云南冬早蚕豆，小雪后上市。"
+    },
+    {
+      "id": "yangyu",
+      "name": "洋芋",
+      "cat": "薯类",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 77,
+        "protein": 2,
+        "fat": 0.2,
+        "carb": 17.2,
+        "fiber": 0.7,
+        "calcium": 8,
+        "iron": 0.8,
+        "vc": 27,
+        "potassium": 342,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "高原洋芋，冬天耐存。"
+    },
+    {
+      "id": "ercai",
+      "name": "儿菜",
+      "cat": "叶菜",
+      "season": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 20,
+        "protein": 1.5,
+        "fat": 0.2,
+        "carb": 3.5,
+        "fiber": 1.5,
+        "calcium": 30,
+        "iron": 0.5,
+        "vc": 30,
+        "potassium": 280,
+        "betaCarotene": 500
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "川滇冬菜，抱子而生。"
+    },
+    {
+      "id": "lianou",
+      "name": "莲藕",
+      "cat": "根茎",
+      "season": [
+        9,
+        10,
+        11,
+        12,
+        1
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 73,
+        "protein": 1.9,
+        "fat": 0.2,
+        "carb": 16.4,
+        "fiber": 1.2,
+        "calcium": 39,
+        "iron": 1.4,
+        "vc": 44,
+        "potassium": 243,
+        "betaCarotene": 20
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "海西坝子的藕塘，冬至前最粉。"
+    },
+    {
+      "id": "shanyao",
+      "name": "山药",
+      "cat": "根茎",
+      "season": [
+        10,
+        11,
+        12,
+        1,
+        2
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 57,
+        "protein": 1.9,
+        "fat": 0.2,
+        "carb": 12.4,
+        "fiber": 0.8,
+        "calcium": 16,
+        "iron": 0.3,
+        "vc": 5
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "大理山药，入冬起粉。"
+    },
+    {
+      "id": "qiaomai",
+      "name": "苦荞粉",
+      "cat": "谷物",
+      "season": [
+        10,
+        11,
+        12,
+        1
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 340,
+        "protein": 10,
+        "fat": 2.5,
+        "carb": 70,
+        "fiber": 6,
+        "calcium": 30,
+        "iron": 3,
+        "vc": 0,
+        "potassium": 300,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "彝族山地苦荞，一季一收。"
+    },
+    {
+      "id": "hetao",
+      "name": "核桃",
+      "cat": "坚果",
+      "season": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 646,
+        "protein": 14.9,
+        "fat": 58.8,
+        "carb": 19.1,
+        "fiber": 9.5,
+        "calcium": 56,
+        "iron": 2.7,
+        "vc": 1,
+        "potassium": 385,
+        "betaCarotene": 30
+      },
+      "allergens": [
+        "坚果"
+      ],
+      "avoid": [
+        "坚果过敏"
+      ],
+      "note": "漾濞核桃，国家地理标志。"
+    },
+    {
+      "id": "bocai",
+      "name": "菠菜",
+      "cat": "叶菜",
+      "season": [
+        11,
+        12,
+        1,
+        2,
+        3
+      ],
+      "local": false,
+      "per100g": {
+        "kcal": 28,
+        "protein": 2.6,
+        "fat": 0.3,
+        "carb": 4.5,
+        "fiber": 1.7,
+        "calcium": 66,
+        "iron": 2.9,
+        "vc": 32,
+        "potassium": 311,
+        "betaCarotene": 2920
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "配 VC 促铁吸收。"
+    },
+    {
+      "id": "muer",
+      "name": "木耳（干）",
+      "cat": "菌藻",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": false,
+      "per100g": {
+        "kcal": 265,
+        "protein": 12.1,
+        "fat": 1.5,
+        "carb": 65,
+        "fiber": 29.9,
+        "calcium": 247,
+        "iron": 97.4,
+        "vc": 0,
+        "potassium": 757,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "云岭山场椴木木耳，晒干存冬。"
+    },
+    {
+      "id": "baicai",
+      "name": "白菜",
+      "cat": "叶菜",
+      "season": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 17,
+        "protein": 1.5,
+        "fat": 0.1,
+        "carb": 3.2,
+        "fiber": 0.8,
+        "calcium": 50,
+        "iron": 0.7,
+        "vc": 31,
+        "potassium": 130,
+        "betaCarotene": 120
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "冬储菜，越冷越甜。"
+    },
+    {
+      "id": "suanmeicai",
+      "name": "酸腌菜",
+      "cat": "发酵",
+      "season": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 25,
+        "protein": 1,
+        "fat": 0.2,
+        "carb": 4.5,
+        "fiber": 1.5,
+        "calcium": 40,
+        "iron": 0.6,
+        "vc": 2,
+        "potassium": 200,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "弥渡酸腌菜，冬腌第一坛；限钠。"
+    },
+    {
+      "id": "bohe",
+      "name": "薄荷",
+      "cat": "香草",
+      "season": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 30,
+        "protein": 3,
+        "fat": 0.5,
+        "carb": 5,
+        "fiber": 3,
+        "calcium": 200,
+        "iron": 5,
+        "vc": 20,
+        "potassium": 390,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "云南薄荷，解腻不用重油。"
+    },
+    {
+      "id": "doufu",
+      "name": "北豆腐",
+      "cat": "豆制品",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 116,
+        "protein": 12.2,
+        "fat": 5,
+        "carb": 3,
+        "fiber": 0.5,
+        "calcium": 138,
+        "iron": 2.5,
+        "vc": 0,
+        "potassium": 125,
+        "betaCarotene": 0
+      },
+      "allergens": [
+        "大豆"
+      ],
+      "avoid": [
+        "大豆过敏"
+      ],
+      "note": "卤水豆腐，钙高。"
+    },
+    {
+      "id": "xianggan",
+      "name": "香干",
+      "cat": "豆制品",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 140,
+        "protein": 16.2,
+        "fat": 3.6,
+        "carb": 11.5,
+        "fiber": 0.8,
+        "calcium": 308,
+        "iron": 4.9,
+        "vc": 0,
+        "potassium": 140,
+        "betaCarotene": 0
+      },
+      "allergens": [
+        "大豆"
+      ],
+      "avoid": [
+        "大豆过敏"
+      ],
+      "note": "压得紧，钙密度高。"
+    },
+    {
+      "id": "xianggu",
+      "name": "香菇（鲜）",
+      "cat": "菌藻",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 26,
+        "protein": 2.2,
+        "fat": 0.3,
+        "carb": 5.2,
+        "fiber": 3.3,
+        "calcium": 2,
+        "iron": 0.3,
+        "vc": 1,
+        "potassium": 304,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "人工菌，冬天稳定。"
+    },
+    {
+      "id": "nangua",
+      "name": "南瓜",
+      "cat": "瓜果",
+      "season": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 23,
+        "protein": 0.7,
+        "fat": 0.1,
+        "carb": 5.3,
+        "fiber": 0.8,
+        "calcium": 16,
+        "iron": 0.4,
+        "vc": 8,
+        "potassium": 145,
+        "betaCarotene": 890
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "老南瓜存到冬至，越存越甜。"
+    },
+    {
+      "id": "xiaomi",
+      "name": "小米",
+      "cat": "谷物",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": false,
+      "per100g": {
+        "kcal": 361,
+        "protein": 9,
+        "fat": 3.1,
+        "carb": 75.1,
+        "fiber": 1.6,
+        "calcium": 41,
+        "iron": 5.1,
+        "vc": 0,
+        "potassium": 284,
+        "betaCarotene": 100
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "粥底，慢碳。"
+    },
+    {
+      "id": "ersi",
+      "name": "饵丝",
+      "cat": "主食",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 350,
+        "protein": 7,
+        "fat": 0.5,
+        "carb": 78,
+        "fiber": 0.5,
+        "calcium": 10,
+        "iron": 1,
+        "vc": 0,
+        "potassium": 20,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "巍山饵丝，荤版换素版。"
+    },
+    {
+      "id": "xueli",
+      "name": "雪梨",
+      "cat": "水果",
+      "season": [
+        9,
+        10,
+        11,
+        12,
+        1
+      ],
+      "local": false,
+      "per100g": {
+        "kcal": 51,
+        "protein": 0.4,
+        "fat": 0.2,
+        "carb": 13.3,
+        "fiber": 3.1,
+        "calcium": 9,
+        "iron": 0.5,
+        "vc": 6,
+        "potassium": 92,
+        "betaCarotene": 10
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "冬日润燥，不加糖。"
+    },
+    {
+      "id": "biji",
+      "name": "荸荠",
+      "cat": "根茎",
+      "season": [
+        11,
+        12,
+        1,
+        2
+      ],
+      "local": false,
+      "per100g": {
+        "kcal": 61,
+        "protein": 1.2,
+        "fat": 0.2,
+        "carb": 14.2,
+        "fiber": 1.1,
+        "calcium": 4,
+        "iron": 0.6,
+        "vc": 7,
+        "potassium": 306,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "脆甜，煮汤。"
+    },
+    {
+      "id": "gouqi",
+      "name": "枸杞（干）",
+      "cat": "干果",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": false,
+      "per100g": {
+        "kcal": 258,
+        "protein": 13.9,
+        "fat": 1.5,
+        "carb": 64.1,
+        "fiber": 16.9,
+        "calcium": 60,
+        "iron": 5.4,
+        "vc": 0,
+        "potassium": 434,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "少量点缀，不比功效。"
+    },
+    {
+      "id": "huasheng",
+      "name": "花生",
+      "cat": "坚果",
+      "season": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": false,
+      "per100g": {
+        "kcal": 574,
+        "protein": 24.8,
+        "fat": 44.3,
+        "carb": 21.7,
+        "fiber": 5.5,
+        "calcium": 39,
+        "iron": 2.1,
+        "vc": 0,
+        "potassium": 587,
+        "betaCarotene": 5
+      },
+      "allergens": [
+        "花生"
+      ],
+      "avoid": [
+        "花生过敏"
+      ],
+      "note": "汤里增香，注意霉变。"
+    },
+    {
+      "id": "chunsun",
+      "name": "春笋",
+      "cat": "笋类",
+      "season": [
+        3,
+        4,
+        5
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 23,
+        "protein": 2.4,
+        "fat": 0.1,
+        "carb": 3.6,
+        "fiber": 2.8,
+        "calcium": 9,
+        "iron": 0.5,
+        "vc": 5,
+        "potassium": 389,
+        "betaCarotene": 0
+      },
+      "allergens": [
+        "春笋",
+        "笋"
+      ],
+      "avoid": [],
+      "note": "清明前后，笋最嫩；焯水去涩。"
+    },
+    {
+      "id": "jicai",
+      "name": "荠菜",
+      "cat": "叶菜",
+      "season": [
+        2,
+        3,
+        4
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 27,
+        "protein": 2.9,
+        "fat": 0.4,
+        "carb": 4.7,
+        "fiber": 1.7,
+        "calcium": 294,
+        "iron": 5.4,
+        "vc": 43,
+        "potassium": 280,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "田埂与菜地，雨水后最鲜。"
+    },
+    {
+      "id": "xiangchun",
+      "name": "香椿",
+      "cat": "芽菜",
+      "season": [
+        3,
+        4
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 47,
+        "protein": 1.7,
+        "fat": 0.4,
+        "carb": 10.9,
+        "fiber": 1.8,
+        "calcium": 96,
+        "iron": 3.9,
+        "vc": 40,
+        "potassium": 172,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "谷雨前；焯水 30 秒。"
+    },
+    {
+      "id": "jiucai",
+      "name": "韭菜",
+      "cat": "叶菜",
+      "season": [
+        2,
+        3,
+        4
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 25,
+        "protein": 2.4,
+        "fat": 0.4,
+        "carb": 4.6,
+        "fiber": 1.4,
+        "calcium": 42,
+        "iron": 1.6,
+        "vc": 24,
+        "potassium": 247,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [
+        "五辛"
+      ],
+      "note": "五辛；少量提味。"
+    },
+    {
+      "id": "wosun",
+      "name": "莴笋",
+      "cat": "茎菜",
+      "season": [
+        3,
+        4,
+        5
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 15,
+        "protein": 1.0,
+        "fat": 0.1,
+        "carb": 2.8,
+        "fiber": 0.6,
+        "calcium": 23,
+        "iron": 0.9,
+        "vc": 4,
+        "potassium": 212,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "削皮后凉拌或快炒。"
+    },
+    {
+      "id": "qincai",
+      "name": "芹菜",
+      "cat": "茎菜",
+      "season": [
+        3,
+        4,
+        5
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 17,
+        "protein": 0.8,
+        "fat": 0.1,
+        "carb": 3.9,
+        "fiber": 1.4,
+        "calcium": 48,
+        "iron": 0.8,
+        "vc": 12,
+        "potassium": 206,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "叶比茎更香，别扔。"
+    },
+    {
+      "id": "fanqie",
+      "name": "番茄",
+      "cat": "果菜",
+      "season": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 20,
+        "protein": 0.9,
+        "fat": 0.2,
+        "carb": 4.0,
+        "fiber": 0.5,
+        "calcium": 10,
+        "iron": 0.4,
+        "vc": 19,
+        "potassium": 163,
+        "betaCarotene": 550
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "熟吃番茄红素更好吸收。"
+    },
+    {
+      "id": "huanggua",
+      "name": "黄瓜",
+      "cat": "果菜",
+      "season": [
+        6,
+        7,
+        8
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 16,
+        "protein": 0.8,
+        "fat": 0.2,
+        "carb": 2.9,
+        "fiber": 0.5,
+        "calcium": 24,
+        "iron": 0.5,
+        "vc": 9,
+        "potassium": 102,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "拍黄瓜，少盐。"
+    },
+    {
+      "id": "qiezi",
+      "name": "茄子",
+      "cat": "果菜",
+      "season": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 23,
+        "protein": 1.1,
+        "fat": 0.2,
+        "carb": 4.9,
+        "fiber": 1.3,
+        "calcium": 24,
+        "iron": 0.5,
+        "vc": 5,
+        "potassium": 142,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "少油蒸或焖。"
+    },
+    {
+      "id": "sigua",
+      "name": "丝瓜",
+      "cat": "果菜",
+      "season": [
+        6,
+        7,
+        8
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 20,
+        "protein": 1.0,
+        "fat": 0.2,
+        "carb": 4.2,
+        "fiber": 0.6,
+        "calcium": 14,
+        "iron": 0.4,
+        "vc": 5,
+        "potassium": 115,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "汤用，去皮。"
+    },
+    {
+      "id": "donggua",
+      "name": "冬瓜",
+      "cat": "果菜",
+      "season": [
+        7,
+        8,
+        9
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 12,
+        "protein": 0.4,
+        "fat": 0.2,
+        "carb": 2.6,
+        "fiber": 0.7,
+        "calcium": 19,
+        "iron": 0.2,
+        "vc": 18,
+        "potassium": 78,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "连皮煮更清香。"
+    },
+    {
+      "id": "kugua",
+      "name": "苦瓜",
+      "cat": "果菜",
+      "season": [
+        6,
+        7,
+        8
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 22,
+        "protein": 1.0,
+        "fat": 0.1,
+        "carb": 4.9,
+        "fiber": 1.4,
+        "calcium": 14,
+        "iron": 0.7,
+        "vc": 56,
+        "potassium": 256,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "盐腌去苦，别焯太久。"
+    },
+    {
+      "id": "maodou",
+      "name": "毛豆",
+      "cat": "豆类",
+      "season": [
+        6,
+        7,
+        8
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 131,
+        "protein": 13.1,
+        "fat": 5.0,
+        "carb": 10.5,
+        "fiber": 4.0,
+        "calcium": 135,
+        "iron": 3.5,
+        "vc": 27,
+        "potassium": 478,
+        "betaCarotene": 130
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "带荚煮，补植物蛋白。"
+    },
+    {
+      "id": "yumi",
+      "name": "玉米",
+      "cat": "谷物",
+      "season": [
+        7,
+        8,
+        9
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 112,
+        "protein": 4.0,
+        "fat": 1.2,
+        "carb": 22.8,
+        "fiber": 2.9,
+        "calcium": 3,
+        "iron": 1.1,
+        "vc": 16,
+        "potassium": 238,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "当季甜玉米，替一部分主食。"
+    },
+    {
+      "id": "jiangdou",
+      "name": "豇豆",
+      "cat": "豆类",
+      "season": [
+        6,
+        7,
+        8
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 34,
+        "protein": 2.7,
+        "fat": 0.2,
+        "carb": 5.8,
+        "fiber": 2.3,
+        "calcium": 42,
+        "iron": 1.0,
+        "vc": 18,
+        "potassium": 145,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "必须彻底煮熟。"
+    },
+    {
+      "id": "kongxincai",
+      "name": "空心菜",
+      "cat": "叶菜",
+      "season": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 23,
+        "protein": 2.2,
+        "fat": 0.3,
+        "carb": 3.6,
+        "fiber": 1.4,
+        "calcium": 99,
+        "iron": 2.3,
+        "vc": 25,
+        "potassium": 243,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "大火快炒，别盖锅。"
+    },
+    {
+      "id": "xiancai",
+      "name": "苋菜",
+      "cat": "叶菜",
+      "season": [
+        6,
+        7,
+        8
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 30,
+        "protein": 2.8,
+        "fat": 0.4,
+        "carb": 5.0,
+        "fiber": 2.2,
+        "calcium": 187,
+        "iron": 5.4,
+        "vc": 47,
+        "potassium": 340,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "红苋菜，钙和铁都不低。"
+    },
+    {
+      "id": "lvdou",
+      "name": "绿豆",
+      "cat": "豆类",
+      "season": [
+        6,
+        7,
+        8
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 329,
+        "protein": 21.6,
+        "fat": 0.8,
+        "carb": 62.0,
+        "fiber": 6.4,
+        "calcium": 81,
+        "iron": 6.5,
+        "vc": 0,
+        "potassium": 787,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "干豆；煮汤不加糖。"
+    },
+    {
+      "id": "yimi",
+      "name": "薏米",
+      "cat": "谷物",
+      "season": [
+        7,
+        8
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 361,
+        "protein": 12.8,
+        "fat": 3.3,
+        "carb": 71.1,
+        "fiber": 2.0,
+        "calcium": 42,
+        "iron": 3.6,
+        "vc": 0,
+        "potassium": 238,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "干品；与冬瓜同煮。"
+    },
+    {
+      "id": "lianzi",
+      "name": "莲子",
+      "cat": "坚果种子",
+      "season": [
+        7,
+        8,
+        9
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 350,
+        "protein": 17.2,
+        "fat": 2.0,
+        "carb": 67.2,
+        "fiber": 3.0,
+        "calcium": 97,
+        "iron": 3.6,
+        "vc": 5,
+        "potassium": 846,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "干品；去芯不苦。"
+    },
+    {
+      "id": "banli",
+      "name": "板栗",
+      "cat": "坚果种子",
+      "season": [
+        9,
+        10,
+        11
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 188,
+        "protein": 4.2,
+        "fat": 0.7,
+        "carb": 42.2,
+        "fiber": 1.7,
+        "calcium": 17,
+        "iron": 1.1,
+        "vc": 24,
+        "potassium": 442,
+        "betaCarotene": 190
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "当季；替一部分主食。"
+    },
+    {
+      "id": "yutou",
+      "name": "芋头",
+      "cat": "薯类",
+      "season": [
+        9,
+        10,
+        11
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 56,
+        "protein": 2.2,
+        "fat": 0.2,
+        "carb": 12.7,
+        "fiber": 1.0,
+        "calcium": 36,
+        "iron": 1.0,
+        "vc": 6,
+        "potassium": 378,
+        "betaCarotene": 20
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "蒸熟蘸盐，或与香菇同蒸。"
+    },
+    {
+      "id": "hongshu",
+      "name": "红薯",
+      "cat": "薯类",
+      "season": [
+        9,
+        10,
+        11
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 86,
+        "protein": 1.6,
+        "fat": 0.2,
+        "carb": 20.1,
+        "fiber": 3.0,
+        "calcium": 30,
+        "iron": 0.6,
+        "vc": 26,
+        "potassium": 130,
+        "betaCarotene": 750
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "烤或煮粥；别空腹吃太多。"
+    },
+    {
+      "id": "yiner",
+      "name": "银耳（干）",
+      "cat": "菌类",
+      "season": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 261,
+        "protein": 10.0,
+        "fat": 1.4,
+        "carb": 67.3,
+        "fiber": 30.4,
+        "calcium": 36,
+        "iron": 4.1,
+        "vc": 0,
+        "potassium": 1588,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "干品；泡发后煮 40 分钟。"
+    },
+    {
+      "id": "baihe",
+      "name": "百合（鲜）",
+      "cat": "茎菜",
+      "season": [
+        8,
+        9,
+        10
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 166,
+        "protein": 3.2,
+        "fat": 0.1,
+        "carb": 38.8,
+        "fiber": 1.7,
+        "calcium": 11,
+        "iron": 1.0,
+        "vc": 18,
+        "potassium": 510,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "鲜百合；瓣白，微苦。"
+    },
+    {
+      "id": "lingjiao",
+      "name": "菱角",
+      "cat": "坚果种子",
+      "season": [
+        8,
+        9,
+        10
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 98,
+        "protein": 3.6,
+        "fat": 0.5,
+        "carb": 21.4,
+        "fiber": 1.7,
+        "calcium": 7,
+        "iron": 0.6,
+        "vc": 13,
+        "potassium": 437,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "洱海菱角；煮熟剥壳。"
+    },
+    {
+      "id": "shizi",
+      "name": "柿子",
+      "cat": "水果",
+      "season": [
+        10,
+        11
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 74,
+        "protein": 0.4,
+        "fat": 0.1,
+        "carb": 18.5,
+        "fiber": 1.4,
+        "calcium": 9,
+        "iron": 0.2,
+        "vc": 30,
+        "potassium": 151,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "熟透再吃；别空腹。"
+    },
+    {
+      "id": "shiliu",
+      "name": "石榴",
+      "cat": "水果",
+      "season": [
+        9,
+        10
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 72,
+        "protein": 1.4,
+        "fat": 0.2,
+        "carb": 18.7,
+        "fiber": 4.8,
+        "calcium": 9,
+        "iron": 0.3,
+        "vc": 9,
+        "potassium": 231,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "当季；吐籽或嚼碎。"
+    },
+    {
+      "id": "fuzhu",
+      "name": "腐竹",
+      "cat": "豆制品",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 461,
+        "protein": 44.6,
+        "fat": 21.7,
+        "carb": 22.3,
+        "fiber": 1.0,
+        "calcium": 77,
+        "iron": 16.5,
+        "vc": 0,
+        "potassium": 553,
+        "betaCarotene": 0
+      },
+      "allergens": [
+        "大豆"
+      ],
+      "avoid": [],
+      "note": "干品；泡发后烧。"
+    },
+    {
+      "id": "limai",
+      "name": "藜麦",
+      "cat": "谷物",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 368,
+        "protein": 14.1,
+        "fat": 6.1,
+        "carb": 64.2,
+        "fiber": 7.0,
+        "calcium": 47,
+        "iron": 4.6,
+        "vc": 0,
+        "potassium": 563,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "替一部分米；洗去皂苷。"
+    },
+    {
+      "id": "yanmai",
+      "name": "燕麦",
+      "cat": "谷物",
+      "season": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 367,
+        "protein": 15.0,
+        "fat": 6.7,
+        "carb": 61.6,
+        "fiber": 10.6,
+        "calcium": 54,
+        "iron": 4.7,
+        "vc": 0,
+        "potassium": 214,
+        "betaCarotene": 0
+      },
+      "allergens": [
+        "麸质"
+      ],
+      "avoid": [],
+      "note": "选纯燕麦；注意交叉污染。"
+    },
+    {
+      "id": "qingmei",
+      "name": "青梅",
+      "cat": "水果",
+      "season": [
+        5,
+        6
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 41,
+        "protein": 0.9,
+        "fat": 0.9,
+        "carb": 7.9,
+        "fiber": 1.0,
+        "calcium": 11,
+        "iron": 0.6,
+        "vc": 5,
+        "potassium": 0,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "极酸；煮梅/腌梅，不直接吃。"
+    },
+    {
+      "id": "aicao",
+      "name": "艾草",
+      "cat": "叶菜",
+      "season": [
+        3,
+        4
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 40,
+        "protein": 3.0,
+        "fat": 0.5,
+        "carb": 6.0,
+        "fiber": 2.0,
+        "calcium": 100,
+        "iron": 2.0,
+        "vc": 10,
+        "potassium": 0,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "清明前后；青团用汁。"
+    },
+    {
+      "id": "wandou",
+      "name": "豌豆",
+      "cat": "豆类",
+      "season": [
+        4,
+        5,
+        6
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 111,
+        "protein": 7.4,
+        "fat": 0.3,
+        "carb": 21.2,
+        "fiber": 3.0,
+        "calcium": 21,
+        "iron": 1.7,
+        "vc": 14,
+        "potassium": 332,
+        "betaCarotene": 0
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "鲜豌豆；老豌豆磨粉做豌豆粉。"
+    },
+    {
+      "id": "huluobo",
+      "name": "胡萝卜",
+      "cat": "根菜",
+      "season": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "local": true,
+      "per100g": {
+        "kcal": 39,
+        "protein": 1.0,
+        "fat": 0.2,
+        "carb": 8.8,
+        "fiber": 2.8,
+        "calcium": 32,
+        "iron": 0.5,
+        "vc": 13,
+        "betaCarotene": 4130,
+        "potassium": 193
+      },
+      "allergens": [],
+      "avoid": [],
+      "note": "本地胡萝卜；β-胡萝卜素是脂溶性，少油同烹更好吸收。",
+      "tags": [
+        "β-胡萝卜素",
+        "补钾",
+        "耐存"
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": "r1",
+      "name": "豌豆尖豆腐汤",
+      "term": "xiaoxue",
+      "items": [
+        [
+          "wandouxian",
+          80
+        ],
+        [
+          "doufu",
+          100
+        ]
+      ],
+      "steps": [
+        "水开下豆腐块煮 3 分钟",
+        "下豌豆尖 20 秒",
+        "盐少许，关火"
+      ],
+      "culture": "南涧冬早豌豆，掐了又长；白族冬天的一碗清汤。",
+      "refs": [
+        "CFCT6",
+        "DRI2023"
+      ]
+    },
+    {
+      "id": "r2",
+      "name": "青蚕豆洋芋焖饭",
+      "term": "xiaoxue",
+      "items": [
+        [
+          "candan",
+          80
+        ],
+        [
+          "yangyu",
+          80
+        ],
+        [
+          "xiaomi",
+          30
+        ]
+      ],
+      "steps": [
+        "洋芋切丁煸香",
+        "下蚕豆与米",
+        "加水焖 20 分钟"
+      ],
+      "culture": "云南冬早蚕豆，小雪后上市。",
+      "refs": [
+        "CFCT6"
+      ]
+    },
+    {
+      "id": "r3",
+      "name": "白萝卜炖香菇",
+      "term": "xiaoxue",
+      "items": [
+        [
+          "bailuobo",
+          200
+        ],
+        [
+          "xianggu",
+          80
+        ]
+      ],
+      "steps": [
+        "萝卜切滚刀",
+        "香菇泡发",
+        "小火炖 25 分钟"
+      ],
+      "culture": "小雪腌菜，鲜萝卜也能炖一锅。",
+      "refs": [
+        "CFCT6",
+        "DALIZZ"
+      ]
+    },
+    {
+      "id": "r4",
+      "name": "莲藕花生汤",
+      "term": "daxue",
+      "items": [
+        [
+          "lianou",
+          200
+        ],
+        [
+          "huasheng",
+          30
+        ]
+      ],
+      "steps": [
+        "藕切块",
+        "花生提前泡",
+        "炖 40 分钟"
+      ],
+      "culture": "海西坝子的藕塘，冬至前最粉。",
+      "refs": [
+        "CFCT6"
+      ]
+    },
+    {
+      "id": "r5",
+      "name": "山药枸杞羹",
+      "term": "xiaohan",
+      "items": [
+        [
+          "shanyao",
+          150
+        ],
+        [
+          "gouqi",
+          10
+        ]
+      ],
+      "steps": [
+        "山药蒸软压泥",
+        "加水煮开",
+        "撒枸杞"
+      ],
+      "culture": "大理山药，入冬起粉。",
+      "refs": [
+        "CFCT6"
+      ]
+    },
+    {
+      "id": "r6",
+      "name": "苦荞粑粑",
+      "term": "lidong",
+      "items": [
+        [
+          "qiaomai",
+          80
+        ]
+      ],
+      "steps": [
+        "苦荞粉加水调糊",
+        "平底锅小火",
+        "两面焦黄"
+      ],
+      "culture": "彝族山地苦荞，一季一收。",
+      "refs": [
+        "CFCT6"
+      ]
+    },
+    {
+      "id": "r7",
+      "name": "核桃拌菠菜",
+      "term": "lidong",
+      "items": [
+        [
+          "hetao",
+          20
+        ],
+        [
+          "bocai",
+          150
+        ]
+      ],
+      "steps": [
+        "菠菜焯水",
+        "核桃烤香",
+        "少盐少醋拌"
+      ],
+      "culture": "漾濞核桃，国家地理标志。",
+      "refs": [
+        "CFCT6",
+        "GI"
+      ]
+    },
+    {
+      "id": "r8",
+      "name": "木耳炒白菜",
+      "term": "daxue",
+      "items": [
+        [
+          "muer",
+          5
+        ],
+        [
+          "baicai",
+          200
+        ]
+      ],
+      "steps": [
+        "木耳泡发",
+        "白菜切片",
+        "大火快炒"
+      ],
+      "culture": "云岭山场椴木木耳，晒干存冬。",
+      "refs": [
+        "CFCT6"
+      ]
+    },
+    {
+      "id": "r9",
+      "name": "薄荷拌豆腐",
+      "term": "xiaoxue",
+      "items": [
+        [
+          "bohe",
+          10
+        ],
+        [
+          "doufu",
+          150
+        ]
+      ],
+      "steps": [
+        "豆腐焯水",
+        "薄荷切碎",
+        "盐/醋/少许油"
+      ],
+      "culture": "云南薄荷，解腻不用重油。",
+      "refs": [
+        "CFCT6"
+      ]
+    },
+    {
+      "id": "r10",
+      "name": "南瓜小米粥",
+      "term": "daxue",
+      "items": [
+        [
+          "nangua",
+          150
+        ],
+        [
+          "xiaomi",
+          50
+        ]
+      ],
+      "steps": [
+        "南瓜切块",
+        "小米洗净",
+        "煮 30 分钟"
+      ],
+      "culture": "老南瓜存到冬至，越存越甜。",
+      "refs": [
+        "CFCT6"
+      ]
+    },
+    {
+      "id": "r11",
+      "name": "荸荠雪梨汤",
+      "term": "xiaoxue",
+      "items": [
+        [
+          "biji",
+          100
+        ],
+        [
+          "xueli",
+          100
+        ]
+      ],
+      "steps": [
+        "荸荠去皮",
+        "雪梨切块",
+        "煮 20 分钟，不加糖"
+      ],
+      "culture": "冬日润燥，不放冰糖。",
+      "refs": [
+        "CFCT6"
+      ]
+    },
+    {
+      "id": "r12",
+      "name": "酸腌菜洋芋汤",
+      "term": "xiaoxue",
+      "items": [
+        [
+          "suanmeicai",
+          20
+        ],
+        [
+          "yangyu",
+          150
+        ]
+      ],
+      "steps": [
+        "腌菜切碎",
+        "洋芋切条",
+        "煮 15 分钟，限盐"
+      ],
+      "culture": "弥渡酸腌菜，冬腌第一坛。",
+      "refs": [
+        "CFCT6",
+        "DALIZZ"
+      ]
+    },
+    {
+      "id": "r13",
+      "name": "春笋焖饭",
+      "term": "jingzhe",
+      "items": [
+        [
+          "chunsun",
+          120
+        ],
+        [
+          "yangyu",
+          100
+        ],
+        [
+          "xiaomi",
+          60
+        ],
+        [
+          "xianggu",
+          50
+        ]
+      ],
+      "steps": [
+        "春笋焯水 2 分钟，切段",
+        "洋芋切块，香菇切片",
+        "小米淘净，加水没过一指，铺上菜",
+        "小火焖 25 分钟，关火焖 5 分钟"
+      ],
+      "culture": "惊蛰前后，苍山脚下的春笋最嫩；一锅焖饭，把春天焖进米里。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r14",
+      "name": "荠菜豆腐羹",
+      "term": "yushui",
+      "items": [
+        [
+          "jicai",
+          100
+        ],
+        [
+          "doufu",
+          120
+        ],
+        [
+          "xianggu",
+          40
+        ]
+      ],
+      "steps": [
+        "荠菜焯水 20 秒，切碎",
+        "豆腐切小丁，香菇切末",
+        "水开下豆腐、香菇煮 3 分钟",
+        "下荠菜，勾薄芡，盐少许"
+      ],
+      "culture": "雨水后田埂上的荠菜，是白族人家春天的一碗羹。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r15",
+      "name": "香椿拌豆腐",
+      "term": "chunfen",
+      "items": [
+        [
+          "xiangchun",
+          50
+        ],
+        [
+          "doufu",
+          150
+        ]
+      ],
+      "steps": [
+        "香椿焯水 30 秒，切末",
+        "豆腐切块，开水烫 1 分钟",
+        "香椿末铺面，盐/香油少许",
+        "拌开即食"
+      ],
+      "culture": "春分前后，香椿芽紫红；焯水去亚硝酸盐，是这道菜的关键。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r16",
+      "name": "莴笋炒木耳",
+      "term": "guyu",
+      "items": [
+        [
+          "wosun",
+          150
+        ],
+        [
+          "muer",
+          30
+        ]
+      ],
+      "steps": [
+        "木耳泡发，焯水 1 分钟",
+        "莴笋切片，少油快炒",
+        "下木耳，盐少许，出锅"
+      ],
+      "culture": "谷雨前后，莴笋脆；木耳用干品，泡发后称重。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r17",
+      "name": "番茄豆腐汤",
+      "term": "xiazhi",
+      "items": [
+        [
+          "fanqie",
+          150
+        ],
+        [
+          "doufu",
+          100
+        ]
+      ],
+      "steps": [
+        "番茄切块，少油炒出汁",
+        "加水烧开，下豆腐煮 3 分钟",
+        "盐少许，关火"
+      ],
+      "culture": "夏至前后，番茄沙瓤；一碗酸汤，比冰饮更解暑。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r18",
+      "name": "黄瓜拌木耳",
+      "term": "xiaoshu",
+      "items": [
+        [
+          "huanggua",
+          150
+        ],
+        [
+          "muer",
+          30
+        ]
+      ],
+      "steps": [
+        "木耳泡发，焯水 1 分钟",
+        "黄瓜拍裂，切段",
+        "蒜/醋/盐少许（可免五辛）",
+        "拌匀，冷藏 10 分钟"
+      ],
+      "culture": "小暑的黄瓜最脆；不放蒜，也能清口。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r19",
+      "name": "茄子焖豇豆",
+      "term": "mangzhong",
+      "items": [
+        [
+          "qiezi",
+          150
+        ],
+        [
+          "jiangdou",
+          100
+        ]
+      ],
+      "steps": [
+        "茄子切条，少油煎软",
+        "豇豆切段，彻底炒熟",
+        "合炒，加少量水焖 5 分钟",
+        "盐/酱油少许"
+      ],
+      "culture": "芒种前后，豇豆结荚；豇豆必须彻底煮熟。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r20",
+      "name": "冬瓜薏米汤",
+      "term": "dashu",
+      "items": [
+        [
+          "donggua",
+          200
+        ],
+        [
+          "yimi",
+          40
+        ]
+      ],
+      "steps": [
+        "薏米提前泡 2 小时",
+        "冬瓜连皮切块",
+        "水开下薏米煮 30 分钟",
+        "下冬瓜再煮 15 分钟，盐少许"
+      ],
+      "culture": "大暑湿热，冬瓜连皮、薏米慢煮；不承诺祛湿疗效。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r21",
+      "name": "苦瓜炒毛豆",
+      "term": "xiaoman",
+      "items": [
+        [
+          "kugua",
+          150
+        ],
+        [
+          "maodou",
+          80
+        ]
+      ],
+      "steps": [
+        "苦瓜去瓤切片，盐腌 10 分钟",
+        "毛豆剥仁，焯水 2 分钟",
+        "少油快炒，盐少许",
+        "苦瓜断生即可"
+      ],
+      "culture": "小满苦菜秀；苦瓜的苦，是夏天的提醒。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r22",
+      "name": "绿豆汤",
+      "term": "xiazhi",
+      "items": [
+        [
+          "lvdou",
+          60
+        ]
+      ],
+      "steps": [
+        "绿豆洗净，冷水下锅",
+        "水开转小火 30 分钟",
+        "豆开花即可，不加糖",
+        "放凉或温饮"
+      ],
+      "culture": "夏至一碗绿豆汤，是很多云南人家的夏天。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r23",
+      "name": "板栗焖饭",
+      "term": "qiufen",
+      "items": [
+        [
+          "banli",
+          80
+        ],
+        [
+          "yangyu",
+          100
+        ],
+        [
+          "xiaomi",
+          60
+        ]
+      ],
+      "steps": [
+        "板栗去壳，洋芋切块",
+        "小米淘净，加水没过一指",
+        "铺上板栗、洋芋，小火焖 25 分钟",
+        "关火焖 5 分钟"
+      ],
+      "culture": "秋分板栗落，一锅焖饭，甜香是山的味道。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r24",
+      "name": "芋头蒸香菇",
+      "term": "qiufen",
+      "items": [
+        [
+          "yutou",
+          180
+        ],
+        [
+          "xianggu",
+          60
+        ]
+      ],
+      "steps": [
+        "芋头去皮切块，香菇切片",
+        "少油炒香菇，加盐",
+        "铺在芋头上，蒸 20 分钟",
+        "撒葱花（可免五辛）"
+      ],
+      "culture": "秋分芋头粉糯；香菇提鲜，不用肉汤。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r25",
+      "name": "红薯小米粥",
+      "term": "bailu",
+      "items": [
+        [
+          "hongshu",
+          150
+        ],
+        [
+          "xiaomi",
+          60
+        ]
+      ],
+      "steps": [
+        "小米淘净，水开下锅",
+        "红薯切块，同煮 25 分钟",
+        "粥稠即可，不加糖"
+      ],
+      "culture": "白露身不露；一碗红薯粥，是秋天的早饭。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r26",
+      "name": "银耳百合羹",
+      "term": "chushu",
+      "items": [
+        [
+          "yiner",
+          20
+        ],
+        [
+          "baihe",
+          80
+        ],
+        [
+          "gouqi",
+          10
+        ]
+      ],
+      "steps": [
+        "银耳泡发，撕小朵",
+        "加水煮 40 分钟至出胶",
+        "下百合煮 10 分钟",
+        "关火前下枸杞，不加糖"
+      ],
+      "culture": "处暑前后，百合上市；银耳出胶靠时间，不靠糖。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r27",
+      "name": "菱角焖饭",
+      "term": "hanlu",
+      "items": [
+        [
+          "lingjiao",
+          100
+        ],
+        [
+          "yangyu",
+          100
+        ],
+        [
+          "xiaomi",
+          60
+        ]
+      ],
+      "steps": [
+        "菱角煮熟剥壳",
+        "洋芋切块，小米淘净",
+        "加水没过一指，铺菱角、洋芋",
+        "小火焖 25 分钟"
+      ],
+      "culture": "寒露前后，洱海菱角；一碗饭，有水乡的粉糯。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r28",
+      "name": "南瓜蒸百合",
+      "term": "qiufen",
+      "items": [
+        [
+          "nangua",
+          200
+        ],
+        [
+          "baihe",
+          80
+        ]
+      ],
+      "steps": [
+        "南瓜切厚片，铺碗底",
+        "百合掰瓣，铺在南瓜上",
+        "蒸 18 分钟，不加糖",
+        "出锅撒少许枸杞"
+      ],
+      "culture": "秋分南瓜老熟，百合清甜；蒸出来的甜，不靠糖。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r29",
+      "name": "莲藕山药汤",
+      "term": "hanlu",
+      "items": [
+        [
+          "lianou",
+          150
+        ],
+        [
+          "shanyao",
+          100
+        ],
+        [
+          "huasheng",
+          30
+        ]
+      ],
+      "steps": [
+        "莲藕切块，山药去皮切段",
+        "花生提前泡 1 小时",
+        "水开下花生煮 20 分钟",
+        "下莲藕、山药再煮 20 分钟，盐少许"
+      ],
+      "culture": "寒露前后，莲藕粉、山药绵；一锅汤，是秋天的底。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r30",
+      "name": "芋头板栗饭",
+      "term": "shuangjiang",
+      "items": [
+        [
+          "yutou",
+          120
+        ],
+        [
+          "banli",
+          60
+        ],
+        [
+          "xiaomi",
+          60
+        ]
+      ],
+      "steps": [
+        "芋头切块，板栗去壳",
+        "小米淘净，加水没过一指",
+        "铺芋头、板栗，小火焖 25 分钟",
+        "关火焖 5 分钟"
+      ],
+      "culture": "霜降前后，芋头与板栗都粉；一锅饭，是山里的秋收。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r31",
+      "name": "冬瓜胡萝卜汤",
+      "term": "xiaoshu",
+      "items": [
+        [
+          "donggua",
+          200
+        ],
+        [
+          "huluobo",
+          100
+        ],
+        [
+          "fanqie",
+          80
+        ],
+        [
+          "xianggu",
+          30
+        ]
+      ],
+      "steps": [
+        "冬瓜连皮切块，胡萝卜切滚刀",
+        "番茄切块，香菇切片",
+        "水开下冬瓜、胡萝卜煮 15 分钟",
+        "下番茄、香菇再煮 8 分钟，盐少许"
+      ],
+      "culture": "小暑湿热，冬瓜补水、胡萝卜补 β-胡萝卜素；一碗汤，把出汗丢掉的钾和水分补回来。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    },
+    {
+      "id": "r32",
+      "name": "胡萝卜炒香干",
+      "term": "lichun",
+      "items": [
+        [
+          "huluobo",
+          150
+        ],
+        [
+          "xianggan",
+          80
+        ]
+      ],
+      "steps": [
+        "胡萝卜切丝，香干切条",
+        "少油先炒胡萝卜 2 分钟",
+        "下香干，盐少许，翻炒出锅"
+      ],
+      "culture": "立春前后，胡萝卜耐存、香干补蛋白；少油同炒，帮 β-胡萝卜素吸收。",
+      "refs": [
+        "CFCT6",
+        "DRI2023",
+        "GUIDE2022"
+      ]
+    }
+  ],
+  "refs": {
+    "CFCT6": {
+      "title": "中国食物成分表（第6版）",
+      "author": "杨月欣 主编",
+      "publisher": "北京大学医学出版社",
+      "tier": "A",
+      "note": "数值为演示估算，页码待核"
+    },
+    "DRI2023": {
+      "title": "中国居民膳食营养素参考摄入量（2023）",
+      "publisher": "中国营养学会",
+      "tier": "A"
+    },
+    "GUIDE2022": {
+      "title": "中国居民膳食指南（2022）",
+      "publisher": "中国营养学会",
+      "tier": "A"
+    },
+    "DALIZZ": {
+      "title": "大理白族自治州志",
+      "tier": "B",
+      "note": "饮食习俗"
+    },
+    "GI": {
+      "title": "漾濞核桃 国家地理标志",
+      "tier": "B"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cream-palette",
+        "value": "*",
+        "files": [
+          "app/globals.css"
+        ],
+        "createdAt": "2026-11-29T10:00:32.654Z",
+        "reason": "用户 brief 指定宣纸 #F3EFE4 为笺纸材质（刻本/装裱），非默认奶油底"
+      }
+    ]
+  }
+}

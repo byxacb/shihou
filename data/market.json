@@ -1,0 +1,38 @@
+{
+ "recipes": [
+  {
+   "id": "r-1a13ef666f",
+   "name": "腐乳烤茄子",
+   "author": "byx.web5.xjdao.net",
+   "authorSub": "3n3geqorylavt",
+   "photo": "/api/uploads/mx1yz14y-ce92e0b6d0.jpg",
+   "ingredients": "长茄子 2 根、白腐乳 2 块、小米辣 2 个、香菜 10g、橄榄油 15g",
+   "steps": "茄子对半剖开，划十字刀，刷油\n200℃ 烤 20 分钟至软塌\n腐乳压泥，加小米辣碎与一勺烤盘汁调匀\n抹在茄肉上再烤 5 分钟，撒香菜",
+   "price": 30,
+   "at": 1795964642638
+  },
+  {
+   "id": "r-8665fbacb1",
+   "name": "酸腌菜炒儿菜",
+   "author": "byx.web5.xjdao.net",
+   "authorSub": "3n3geqorylavt",
+   "photo": "/api/uploads/mx1yu9g9-7433056192.jpg",
+   "ingredients": "儿菜 250g、酸腌菜 60g、蒜 2 瓣、干辣椒 3 个、菜籽油 15g",
+   "steps": "儿菜削去老皮，切滚刀块，撒盐腌 10 分钟，挤干\n酸腌菜切碎，蒜切片\n热油下干辣椒与蒜煸香，再下儿菜大火翻炒两分钟\n放酸腌菜同炒，加少许糖提味，出锅",
+   "price": 10,
+   "at": 1795964434933,
+   "views": 1
+  },
+  {
+   "id": "r-c436a92f69",
+   "name": "菌油拌饵丝",
+   "author": "byx.web5.xjdao.net",
+   "authorSub": "3n3geqorylavt",
+   "photo": "/api/uploads/mx1ys0dk-c1200a9dfe.jpg",
+   "ingredients": "饵丝 200g、鸡枞菌油 20g、豌豆尖 80g、小米辣 1 个、生抽 10g",
+   "steps": "饵丝温水泡软，用滚水煮 90 秒，捞出过凉\n豌豆尖焯 15 秒，捞出\n菌油烧热，下小米辣圈爆香\n饵丝、豌豆尖装碗，淋菌油与生抽，拌开即食",
+   "price": 10,
+   "at": 1795964313945
+  }
+ ]
+}
